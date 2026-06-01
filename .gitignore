@@ -1,0 +1,28 @@
+# Maven
+target/
+
+# Java
+*.class
+*.jar
+*.war
+
+# Logs da CR2
+log-auditoria.csv
+log-auditoria.xml
+log-auditoria.jsonl
+
+# Outros logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
+nbproject/private/
+
+# NetBeans
+build/
+dist/
+
+# Windows
+Thumbs.db
+Desktop.ini
